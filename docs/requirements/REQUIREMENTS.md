@@ -30,6 +30,10 @@ Create, plan, run, monitor and share treasure-hunt games ("Gilgalad") for groups
 | D20 | Team<->organizer communication is in-app messaging tied to team and current point, with a log for organizers. | 2026-12-04 |
 | D21 | Payment model not decided: registration must be designed so payment can be added later. | 2026-12-04 |
 | D22 | Ranking: Day 1 records each team's arrival times. Day 2 uses staggered starts (staggered starts based on Day 1 results; head-start formula still open). Winner = first team to reach the final point AND find the treasure. The prize is the responsibility to organize NEXT year's game, so it is for the willing only (a winner may decline). | 2026-12-04 |
+| D23 | Day 2 head starts are set manually by organizers; the app shows Day 1 results and lets them enter each team's start time. | 2026-12-04 |
+| D24 | Winners always become next year's organizers (no decline path in the app). Reconcile with D22 "only for the willing": assumed meaning is that teams opt in to compete for the prize, to be confirmed. | 2026-12-04 |
+| D25 | Handoff package = game archive + crafting skill, and checklists + day-of runbook. Supplier contacts and participant history are not in scope for handoff. | 2026-12-04 |
+| D26 | Documentation priority: organizer handbook first, then player guide, point-staff guide, developer docs. | 2026-12-04 |
 
 ## 2a. Findings from the 2023 example game (Drive: "Classified - גילגלד 2023 - רשימת הנקודות")
 - A game = ~12-15 points, mostly Jerusalem museums/sites (e.g. Hasmonean heritage museum, trucks & transport museum, Davidka, Islamic art museum, Hansen House, Rehavia walk, food-rescue house, an observatory).
@@ -76,5 +80,6 @@ Too many points, too hard, too little time per point, missing explanations, food
 ## 7. Interview log
 - Round 1: language, sources, MVP, platform (D1-D6).
 - Round 2: archive page contents (deferred to Drive sample), game-day MVP, max drive, offline (D7-D9).
+- Round 5: head start, decline path, handoff, docs priority (D23-D26).
 - Round 4: check-in methods, helpdesk, payment, ranking (D16-D22).
 - Round 3: ingestion, scoring, accounts, crafting skill (D10-D13).
