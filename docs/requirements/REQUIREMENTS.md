@@ -21,6 +21,8 @@ Create, plan, run, monitor and share treasure-hunt games ("Gilgalad") for groups
 | D11 | Scoring is auto-scored with answer keys and bonus questions (as in the 2023 Forms). | 2026-12-04 |
 | D12 | Accounts/roles: organizer/manager, point staff, helpdesk, and players (players join via team link/code, details TBD). | 2026-12-04 |
 | D13 | Game-crafting skill suggests a route from criteria (area, audience, duration, theme), ordered by driving distance, with draft riddles. Humans review. | 2026-12-04 |
+| D14 | An archive prototype already exists (artifact "ארכיון גילגלד", games 28 and 42 ingested). Its game/riddle/place model and provenance-tracking are the seed for the archive schema. | 2026-12-04 |
+| D15 | The game is annual, Fri+Sat before Rosh Hashana, and commemorates Gili Feldman; a Friday-night overnight point is part of the format. | 2026-12-04 |
 
 ## 2a. Findings from the 2023 example game (Drive: "Classified - גילגלד 2023 - רשימת הנקודות")
 - A game = ~12-15 points, mostly Jerusalem museums/sites (e.g. Hasmonean heritage museum, trucks & transport museum, Davidka, Islamic art museum, Hansen House, Rehavia walk, food-rescue house, an observatory).
@@ -29,6 +31,9 @@ Create, plan, run, monitor and share treasure-hunt games ("Gilgalad") for groups
 - A "game management" sheet grids points 5-20 as the organizers' control view; a "point planning" tab exists but is empty.
 - Takeaway: the product replaces Forms+Sheets; scoring, bonus and per-point answer keys are first-class concepts.
 - Caveat: responses contain participant emails (PII); archive ingestion must strip/anonymise them.
+
+## 2b. Findings from Drive + archive prototype
+See `docs/research/2026-12-04-drive-and-archive-findings.md`. Highlights: the 2023 game was run on WhatsApp + Google Forms per point; riddles use verse-ciphers, wordplay and encoded coordinates; the second Drive folder is not yet shared with the connected account.
 
 ## 3. Places engine (core)
 - Inputs: archive of past games, external sources (D4), custom places.
@@ -50,7 +55,8 @@ Too many points, too hard, too little time per point, missing explanations, food
 6. Ranking rules: score, time, bonus weighting, ties.
 7. Segment tuning (families vs. young vs. veterans): difficulty, point count, food stops (page 3 pain points).
 8. Scanning plan: who, resolution, naming convention, where stored (data/archive/ + Drive).
-9. Place record schema and external-source licensing (Google Places terms vs. OSM/Wikidata).
+9. Riddle mechanisms as first-class types (verse cipher, wordplay, coordinates, photo check-in)? Overnight/night point and two-day structure in the model?
+9b. Place record schema and external-source licensing (Google Places terms vs. OSM/Wikidata).
 10. Hosting, budget, and maintainers' ownership split (Raz / Doron / Yossi).
 11. Post-game: photos, online continuation, annual event rhythm (page 1).
 12. Data protection for participant PII.
