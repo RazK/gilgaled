@@ -29,7 +29,7 @@ Create, plan, run, monitor and share treasure-hunt games ("Gilgalad") for groups
 | D19 | Core concept: every point has an on-site **physical task** (look at a specific exhibit, climb to find a hidden item, count stairs...). The team's answer is the proof they were physically there and completed it; this is what feeds back to organizers. | 2026-12-04 |
 | D20 | Team<->organizer communication is in-app messaging tied to team and current point, with a log for organizers. | 2026-12-04 |
 | D21 | Payment model not decided: registration must be designed so payment can be added later. | 2026-12-04 |
-| D22 | Ranking: Day 1 records each team's arrival times. Day 2 uses staggered starts (staggered starts based on Day 1 results; head-start formula still open). Winner = first team to reach the final point AND find the treasure. The prize is the responsibility to organize NEXT year's game, so it is for the willing only (a winner may decline). | 2026-12-04 |
+| D22 | Ranking: Day 1 records each team's arrival times. Day 2 uses staggered starts (staggered starts based on Day 1 results; set manually, see D23). Winner = first team to reach the final point AND find the treasure. The prize is the responsibility to organize NEXT year's game, so it is for the willing only (see D24 for how this is reconciled). | 2026-12-04 |
 | D23 | Day 2 head starts are set manually by organizers; the app shows Day 1 results and lets them enter each team's start time. | 2026-12-04 |
 | D24 | Winners always become next year's organizers (no decline path in the app). Reconcile with D22 "only for the willing": assumed meaning is that teams opt in to compete for the prize, to be confirmed. | 2026-12-04 |
 | D25 | Handoff package = game archive + crafting skill, and checklists + day-of runbook. Supplier contacts and participant history are not in scope for handoff. | 2026-12-04 |
@@ -49,7 +49,7 @@ See `docs/research/2026-12-04-drive-and-archive-findings.md`. Highlights: the 20
 ## 2c. Product implications of D22
 - Time capture per team per point on Day 1; start-order/handicap computation for Day 2.
 - A treasure-found event distinct from reaching the final point.
-- **Organizer succession workflow**: a winner who accepts becomes next year's organizer and needs onboarding and a handoff (archive, templates, checklists, supplier list). If they decline, a fallback is needed.
+- **Organizer succession workflow**: a winner who accepts becomes next year's organizer and needs onboarding and a handoff (archive, crafting skill, checklists, runbook; see D25). Per D24 winners always organize, so no decline path is built (to be confirmed).
 
 ## 3. Places engine (core)
 - Inputs: archive of past games, external sources (D4), custom places.
@@ -62,17 +62,16 @@ Registration and payment, briefing, vehicle marking, progress tracking, riddle h
 ## 5. Pain points to design against (page 3)
 Too many points, too hard, too little time per point, missing explanations, food, exhaustion, late arrival.
 
-## 6. Open questions (next rounds)
+## 6. Open questions (next rounds; recommended next: places engine, items 8-9)
 1. Player identity: team code vs. email? Team size limits? Vehicle marking: what data?
 2. Payment: provider, price model (per team / per person), refunds.
 3. (Answered D18/D19.) Remaining: which proof methods are default per point type? Anti-cheating?
 4. Helpdesk comms: in-app chosen (D20). Remaining: escalation rules, phone fallback, notifications.
 5. Riddle formats to support (open text, numeric, photo, fill-the-letters, multi-step trail) and hint penalties.
-6. Ranking: day-2 head-start formula; treasure-found rule; what if the winner declines; role of score/bonus in ranking.
+6. Ranking: treasure-found rule; role of score/bonus in ranking; confirm the opt-in meaning in D24.
 7. Segment tuning (families vs. young vs. veterans): difficulty, point count, food stops (page 3 pain points).
 8. Scanning plan: who, resolution, naming convention, where stored (data/archive/ + Drive).
-9. Riddle mechanisms as first-class types (verse cipher, wordplay, coordinates, photo check-in)? Overnight/night point and two-day structure in the model?
-9b. Place record schema and external-source licensing (Google Places terms vs. OSM/Wikidata).
+9. Place record schema and external-source licensing (Google Places terms vs. OSM/Wikidata).
 10. Hosting, budget, and maintainers' ownership split (Raz / Doron / Yossi).
 11. Post-game: photos, online continuation, annual event rhythm (page 1).
 12. Data protection for participant PII.
@@ -80,6 +79,7 @@ Too many points, too hard, too little time per point, missing explanations, food
 ## 7. Interview log
 - Round 1: language, sources, MVP, platform (D1-D6).
 - Round 2: archive page contents (deferred to Drive sample), game-day MVP, max drive, offline (D7-D9).
-- Round 5: head start, decline path, handoff, docs priority (D23-D26).
-- Round 4: check-in methods, helpdesk, payment, ranking (D16-D22).
 - Round 3: ingestion, scoring, accounts, crafting skill (D10-D13).
+- Drive/archive review: D14-D15.
+- Round 4: mechanisms, two-day model, check-in, helpdesk, payment, ranking (D16-D22).
+- Round 5: head start, winner as organizer, handoff, docs priority (D23-D26).
