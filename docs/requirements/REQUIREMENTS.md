@@ -23,6 +23,13 @@ Create, plan, run, monitor and share treasure-hunt games ("Gilgalad") for groups
 | D13 | Game-crafting skill suggests a route from criteria (area, audience, duration, theme), ordered by driving distance, with draft riddles. Humans review. | 2026-12-04 |
 | D14 | An archive prototype already exists (artifact "ארכיון גילגלד", games 28 and 42 ingested). Its game/riddle/place model and provenance-tracking are the seed for the archive schema. | 2026-12-04 |
 | D15 | The game is annual, Fri+Sat before Rosh Hashana, and commemorates Gili Feldman; a Friday-night overnight point is part of the format. | 2026-12-04 |
+| D16 | Riddle mechanisms (verse cipher, wordplay, encoded coordinates, photo check-in, ...) are first-class types in the data model. | 2026-12-04 |
+| D17 | Two-day structure with an overnight/night point is part of the core model; single-day games remain possible. | 2026-12-04 |
+| D18 | Proof of arrival supports all four methods: photo check-in, QR/code at the point, GPS proximity, manual staff confirmation. Each organizer picks per point/game. | 2026-12-04 |
+| D19 | Core concept: every point has an on-site **physical task** (look at a specific exhibit, climb to find a hidden item, count stairs...). The team's answer is the proof they were physically there and completed it; this is what feeds back to organizers. | 2026-12-04 |
+| D20 | Team<->organizer communication is in-app messaging tied to team and current point, with a log for organizers. | 2026-12-04 |
+| D21 | Payment model not decided: registration must be designed so payment can be added later. | 2026-12-04 |
+| D22 | Ranking: Day 1 records each team's arrival times. Day 2 uses staggered starts (staggered starts based on Day 1 results; head-start formula still open). Winner = first team to reach the final point AND find the treasure. The prize is the responsibility to organize NEXT year's game, so it is for the willing only (a winner may decline). | 2026-12-04 |
 
 ## 2a. Findings from the 2023 example game (Drive: "Classified - גילגלד 2023 - רשימת הנקודות")
 - A game = ~12-15 points, mostly Jerusalem museums/sites (e.g. Hasmonean heritage museum, trucks & transport museum, Davidka, Islamic art museum, Hansen House, Rehavia walk, food-rescue house, an observatory).
@@ -34,6 +41,11 @@ Create, plan, run, monitor and share treasure-hunt games ("Gilgalad") for groups
 
 ## 2b. Findings from Drive + archive prototype
 See `docs/research/2026-12-04-drive-and-archive-findings.md`. Highlights: the 2023 game was run on WhatsApp + Google Forms per point; riddles use verse-ciphers, wordplay and encoded coordinates; the second Drive folder is not yet shared with the connected account.
+
+## 2c. Product implications of D22
+- Time capture per team per point on Day 1; start-order/handicap computation for Day 2.
+- A treasure-found event distinct from reaching the final point.
+- **Organizer succession workflow**: a winner who accepts becomes next year's organizer and needs onboarding and a handoff (archive, templates, checklists, supplier list). If they decline, a fallback is needed.
 
 ## 3. Places engine (core)
 - Inputs: archive of past games, external sources (D4), custom places.
@@ -49,10 +61,10 @@ Too many points, too hard, too little time per point, missing explanations, food
 ## 6. Open questions (next rounds)
 1. Player identity: team code vs. email? Team size limits? Vehicle marking: what data?
 2. Payment: provider, price model (per team / per person), refunds.
-3. Live tracking: self check-in at points (QR/code), GPS, or staff confirmation?
-4. Helpdesk comms: in-app chat, WhatsApp, phone? Escalation rules.
+3. (Answered D18/D19.) Remaining: which proof methods are default per point type? Anti-cheating?
+4. Helpdesk comms: in-app chosen (D20). Remaining: escalation rules, phone fallback, notifications.
 5. Riddle formats to support (open text, numeric, photo, fill-the-letters, multi-step trail) and hint penalties.
-6. Ranking rules: score, time, bonus weighting, ties.
+6. Ranking: day-2 head-start formula; treasure-found rule; what if the winner declines; role of score/bonus in ranking.
 7. Segment tuning (families vs. young vs. veterans): difficulty, point count, food stops (page 3 pain points).
 8. Scanning plan: who, resolution, naming convention, where stored (data/archive/ + Drive).
 9. Riddle mechanisms as first-class types (verse cipher, wordplay, coordinates, photo check-in)? Overnight/night point and two-day structure in the model?
@@ -64,4 +76,5 @@ Too many points, too hard, too little time per point, missing explanations, food
 ## 7. Interview log
 - Round 1: language, sources, MVP, platform (D1-D6).
 - Round 2: archive page contents (deferred to Drive sample), game-day MVP, max drive, offline (D7-D9).
+- Round 4: check-in methods, helpdesk, payment, ranking (D16-D22).
 - Round 3: ingestion, scoring, accounts, crafting skill (D10-D13).
